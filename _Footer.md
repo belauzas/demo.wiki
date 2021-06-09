@@ -1,1 +1,1 @@
-Here is custom FOOTER
+Here is a custom FOOTER
